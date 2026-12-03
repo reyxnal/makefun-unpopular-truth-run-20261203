@@ -8,6 +8,7 @@ import os
 import sys
 
 CLAIM = "Most people don't want honesty;"
+# They want the same opinion back, just better lit.
 TWIST = "they want their opinion returned with better lighting."
 ENTRY = f"{CLAIM} {TWIST}"
 CAP = 200
